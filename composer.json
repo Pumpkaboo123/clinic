@@ -1,0 +1,14 @@
+{
+  "name": "smart-clinic/app",
+  "description": "Simple smart clinic portal with patients, doctors, appointments, and chat.",
+  "type": "project",
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "SmartClinic\\": "src/"
+    }
+  }
+}
+
